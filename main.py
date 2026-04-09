@@ -7,7 +7,7 @@ def process_test_case(tc_id):
     print(f"\n{'='*60}\nRUNNING TEST CASE: {tc_id}\n{'='*60}")
     
     # 1. Load Data
-    if tc_id == 0:
+    if tc_id == -1:
         data = generate_synthetic_data()
     else:
         # Looks for files named "test_1.dzn", "test_2.dzn", etc.
@@ -35,6 +35,6 @@ if __name__ == "__main__":
     # Set to 1 to run "test_1.dzn"
     # Set to 2 to run "test_2.dzn", etc.
     
-    CHOSEN_TEST_CASE = 4
+    CHOSEN_TEST_CASE = 1
     
     process_test_case(CHOSEN_TEST_CASE)
